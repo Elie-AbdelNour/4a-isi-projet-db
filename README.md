@@ -1,8 +1,7 @@
-# Collaborators:
+## Collaborators
 
-ABDEL NOUR Elie
-
-Peter
+- ABDEL NOUR Elie ([Elie-AbdelNour](https://github.com/Elie-AbdelNour))
+- Peter ([PeterHackz](https://github.com/PeterHackz))
 
 # Other Repo's Links:
 
